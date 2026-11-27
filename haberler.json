@@ -1,0 +1,16 @@
+{
+  "haberler": [
+    {
+      "baslik": "Phoenix Launcher yayında!",
+      "tarih": "2026-11-27",
+      "etiket": "Duyuru",
+      "metin": "Artık sunucuya tek tıkla, giriş ekranıyla uğraşmadan bağlanabilirsin. Hesabınla giriş yap, Oyna'ya bas ve Hogwarts'a ışınlan."
+    },
+    {
+      "baslik": "Test sürecindeyiz",
+      "tarih": "2026-11-27",
+      "etiket": "Bilgi",
+      "metin": "Sunucu şu an test aşamasında. Hata görürsen Discord'daki #hata-bildir kanalına yazabilirsin."
+    }
+  ]
+}
